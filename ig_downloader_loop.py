@@ -11,7 +11,7 @@ OUTDIR = Path.home() / "Desktop" / "IG_Downloads"
 OUTDIR.mkdir(parents=True, exist_ok=True)
 
 # Session fallback chỉ dùng khi link lỗi private/hết hạn/bị chặn
-INSTAGRAM_COOKIES = "61970863406%3AbgtMb82DWn6m40%3A20%3AAYjYjU5K3Hec6S7G7tWhqQchgD8H_r17KYiZPRu89A"
+INSTAGRAM_COOKIES = ""
 
 IG_RE = re.compile(r"https?://(?:www\.)?instagram\.com/(?:reel|reels|p)/[^\s]+", re.IGNORECASE)
 
